@@ -1,0 +1,39 @@
+name: "💡 技术提案与新点子 / RFC & Idea Proposal"
+description: "围绕 AI Agent、零信任漏洞核验、护栏或离线靶场提出新的架构方案或特性建议"
+title: "[RFC] <提案标题>"
+labels: ["rfc"]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: "所属技术路线 / Target Track"
+      options:
+        - "Track 1 · 自主攻防与断网沙箱智能体"
+        - "Track 2 · 零信任漏洞核验与评测基准"
+        - "Track 3 · 大模型护栏与模块化 SKILL.md"
+        - "跨方向 / 社区工程基建"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "痛点与动机 / Problem & Motivation"
+      description: "这个提案解决什么实际问题？为什么现有设计不够用？"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "核心设计方案 / Proposed Design"
+      description: "请描述输入输出边界、关键接口、验证方式及安全隔离考虑。"
+    validations:
+      required: true
+  - type: dropdown
+    id: ownership
+    attributes:
+      label: "参与意愿 / Involvement"
+      options:
+        - "仅抛出想法供讨论（Open for Discussion）"
+        - "愿意认领并主导 PR 实现（Willing to Implement）"
+    validations:
+      required: true

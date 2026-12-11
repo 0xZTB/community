@@ -1,0 +1,53 @@
+name: "🚀 申请加入组织 / Join ZeroTrustWork"
+description: "1 分钟填写你的技术方向与兴趣，申请加入 ZeroTrustWork 开源社区"
+title: "[Join] <你的 GitHub ID> - <方向>"
+labels: ["recruitment"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎申请加入 **ZeroTrustWork**！请简单介绍你的方向与兴趣，提交后维护者会尽快在 Issue 中与你对接，并引导你完成首个贡献或直接进入技术小组。
+  - type: checkboxes
+    id: roles
+    attributes:
+      label: "你最感兴趣的角色方向（可多选）/ Preferred Role(s)"
+      options:
+        - label: "🤖 AI Agent 架构与调度（Python / asyncio / LangGraph / 模型路由）"
+        - label: "🕵️ 安全研究与 CTF 实战（Web / 内网 / 二进制 / 云原生 / SKILL.md 战术）"
+        - label: "⚡ 全栈与沙箱基础设施（FastAPI / React / TypeScript / Docker 离线沙箱）"
+        - label: "📐 漏洞数据治理与评测基准（Benchmark / 数据集标注 / 技术文档）"
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: "技术背景与代表作 / Skills & Background"
+      description: "简述你熟悉的语言/工具栈、过往开源项目、比赛经历或做过的最酷的事情（附 GitHub 链接更好）。"
+      placeholder: "例如：熟悉 Python/Docker，打过校赛 Web 方向，对 LLM Agent 工具沙箱与自动化核验感兴趣..."
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "希望参与的具体方向或课题 / What Would You Like to Build?"
+      description: "参考 ROADMAP 或 Good First Issues，说说你最想动手的模块或想法。"
+      placeholder: "例如：我想参与 Track 3 的 SKILL.md 校验器设计与 Web 方向技能编写。"
+    validations:
+      required: true
+  - type: dropdown
+    id: availability
+    attributes:
+      label: "每周大概可投入协作时间 / Weekly Availability"
+      options:
+        - "每周 2–4 小时（轻量 RFC / 单点 PR 共建）"
+        - "每周 5–10 小时（核心模块持续参与）"
+        - "深度参与 / 组队打比赛与孵化主力项目"
+    validations:
+      required: true
+  - type: checkboxes
+    id: ethics
+    attributes:
+      label: "安全与开源协作确认 / Community & Security Agreement"
+      options:
+        - label: "我同意所有研究与代码仅面向显式授权的隔离沙箱，绝不提交密钥、敏感信息或未授权攻击目标。"
+          required: true
