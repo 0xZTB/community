@@ -1,7 +1,7 @@
-# ZeroTrustWork Technical Roadmap / 技术路线图
+# 0xZTB Technical Roadmap / 技术路线图
 
-> **Never Trust, Always Verify.**
-> Below are our three active R&D tracks. Each track welcomes RFC proposals, benchmark datasets, and engineering PRs from community contributors.
+> **Never Trust, Always Verify. · Shatter the Ceiling.**
+> Below are our three active R&D tracks inside **0xZTB (Zero-Trust Brigade)**. Each track welcomes RFC proposals, benchmark datasets, and engineering PRs from community contributors.
 
 ---
 
@@ -27,4 +27,4 @@
 
 ---
 
-👉 想主导或认领以上任一开放方向？[**提交技术提案**](https://github.com/ZeroTrustWork/community/issues/new?template=idea-proposal.yml) 或 [**申请加入组织**](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml)。
+👉 想主导或认领以上任一开放方向？[**提交技术提案**](https://github.com/0xZTB/community/issues/new?template=idea-proposal.yml) 或 [**申请加入组织**](https://github.com/0xZTB/community/issues/new?template=join-organization.yml)。

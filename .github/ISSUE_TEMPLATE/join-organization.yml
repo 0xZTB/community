@@ -1,12 +1,12 @@
-name: "🚀 申请加入组织 / Join ZeroTrustWork"
-description: "1 分钟填写你的技术方向与兴趣，申请加入 ZeroTrustWork 开源社区"
+name: "🚀 申请加入组织 / Join 0xZTB"
+description: "1 分钟填写你的技术方向与兴趣，申请加入 0xZTB (Zero-Trust Brigade · 炸天帮)"
 title: "[Join] <你的 GitHub ID> - <方向>"
 labels: ["recruitment"]
 body:
   - type: markdown
     attributes:
       value: |
-        欢迎申请加入 **ZeroTrustWork**！请简单介绍你的方向与兴趣，提交后维护者会尽快在 Issue 中与你对接，并引导你完成首个贡献或直接进入技术小组。
+        欢迎申请加入 **0xZTB（Zero-Trust Brigade · 炸天帮）**！请简单介绍你的方向与兴趣，提交后维护者会尽快在 Issue 中与你对接，并引导你完成首个贡献或直接进入技术小组。
   - type: checkboxes
     id: roles
     attributes:

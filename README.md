@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-light.svg" />
-    <img alt="ZeroTrustWork Community" src="https://raw.githubusercontent.com/ZeroTrustWork/.github/main/assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-light.svg" />
+    <img alt="0xZTB Community" src="https://raw.githubusercontent.com/0xZTB/.github/main/assets/hero-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -10,9 +10,9 @@
   <b>🇨🇳 简体中文</b> &nbsp;|&nbsp; <a href="README.en.md">🇺🇸 English</a>
 </p>
 
-# 欢迎来到 ZeroTrustWork 开源社区中心
+# 欢迎来到 0xZTB 开源社区中心
 
-本仓库是 [**ZeroTrustWork**](https://github.com/ZeroTrustWork) 组织的开源协作与开发者招募中枢。无论你是想**申请加入团队**、**认领第一个贡献任务**，还是**提出前沿 AI × 安全研究想法**，都可以直接在这里开始。
+本仓库是 [**0xZTB（Zero-Trust Brigade · 炸天帮）**](https://github.com/0xZTB) 组织的开源协作与开发者招募中枢。无论你是想**申请加入团队**、**认领第一个贡献任务**，还是**提出前沿 AI × 安全研究想法**，都可以直接在这里开始。
 
 ---
 
@@ -20,10 +20,10 @@
 
 | 你想做什么？ | 一键直达入口 |
 |---|---|
-| **🚀 申请加入 ZeroTrustWork 组织** | [**填写 1 分钟成员加入申请表**](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml) |
-| **🎯 认领新手友好的开源任务** | [**浏览 Good First Issues**](https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
-| **💡 提交新点子 / 技术架构提案** | [**创建 RFC & Idea Proposal**](https://github.com/ZeroTrustWork/community/issues/new?template=idea-proposal.yml) |
-| **💬 参与日常技术交流与提问** | [**前往 GitHub Discussions**](https://github.com/ZeroTrustWork/community/discussions) |
+| **🚀 申请加入 0xZTB 组织** | [**填写 1 分钟成员加入申请表**](https://github.com/0xZTB/community/issues/new?template=join-organization.yml) |
+| **🎯 认领新手友好的开源任务** | [**浏览 Good First Issues**](https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
+| **💡 提交新点子 / 技术架构提案** | [**创建 RFC & Idea Proposal**](https://github.com/0xZTB/community/issues/new?template=idea-proposal.yml) |
+| **💬 参与日常技术交流与提问** | [**前往 GitHub Discussions**](https://github.com/0xZTB/community/discussions) |
 | **🗺️ 了解三大在研方向与里程碑** | [**阅读技术路线图 ROADMAP**](ROADMAP.md) |
 
 ---
@@ -40,13 +40,13 @@
 
 ## 🤝 如何成为组织正式成员？
 
-1. 通过 [**加入申请表**](https://github.com/ZeroTrustWork/community/issues/new?template=join-organization.yml) 介绍你的技术栈与感兴趣方向；
-2. 认领 [`good first issue`](https://github.com/ZeroTrustWork/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 中的任意课题并提交思路/PR，或在 [Discussions](https://github.com/ZeroTrustWork/community/discussions) 参与一次技术共建讨论；
-3. 维护者确认后，你将收到 `@ZeroTrustWork` GitHub 组织邀请，点亮个人主页徽章并进入核心项目组协同开发。
+1. 通过 [**加入申请表**](https://github.com/0xZTB/community/issues/new?template=join-organization.yml) 介绍你的技术栈与感兴趣方向；
+2. 认领 [`good first issue`](https://github.com/0xZTB/community/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 中的任意课题并提交思路/PR，或在 [Discussions](https://github.com/0xZTB/community/discussions) 参与一次技术共建讨论；
+3. 维护者确认后，你将收到 `@0xZTB` GitHub 组织邀请，点亮个人主页徽章并进入核心项目组协同开发。
 
 ---
 
 ## 📜 规范与安全边界
 
-- 行为准则与安全响应遵循组织统一标准：[CONTRIBUTING](https://github.com/ZeroTrustWork/.github/blob/main/CONTRIBUTING.md) · [CODE OF CONDUCT](https://github.com/ZeroTrustWork/.github/blob/main/CODE_OF_CONDUCT.md) · [SECURITY](https://github.com/ZeroTrustWork/.github/blob/main/SECURITY.md)。
+- 行为准则与安全响应遵循组织统一标准：[CONTRIBUTING](https://github.com/0xZTB/.github/blob/main/CONTRIBUTING.md) · [CODE OF CONDUCT](https://github.com/0xZTB/.github/blob/main/CODE_OF_CONDUCT.md) · [SECURITY](https://github.com/0xZTB/.github/blob/main/SECURITY.md)。
 - **授权与隔离原则**：所有攻防实验工具与靶场剧本必须仅面向显式授权的自包含隔离沙箱运行，严禁提交包含密钥、凭据、个人信息或未授权外部目标的内容。
